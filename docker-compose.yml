@@ -15,7 +15,7 @@ services:
       - ./data/models:/data/models
       - ./data/input:/data/input
       - ./data/notebooks:/data/notebooks
-      - ./data/custom_nodes:/data/custom_nodes
+      # - ./data/custom_nodes:/data/custom_nodes
       - ./install:/comfy/install
       # Separate folders for gpu 0
       - ./data/output:/data/output
@@ -52,7 +52,7 @@ services:
       - ./data/models:/data/models
       - ./data/input:/data/input
       - ./data/notebooks:/data/notebooks
-      - ./data/custom_nodes:/data/custom_nodes
+      # - ./data/custom_nodes:/data/custom_nodes
       - ./install:/comfy/install
       # Separate folders for user1
       - ./data/output1:/data/output
@@ -88,7 +88,7 @@ services:
       - ./data/models:/data/models
       - ./data/input:/data/input
       - ./data/notebooks:/data/notebooks
-      - ./data/custom_nodes:/data/custom_nodes
+      # - ./data/custom_nodes:/data/custom_nodes
       - ./install:/comfy/install
       # Separate folders for user2
       - ./data/output2:/data/output
